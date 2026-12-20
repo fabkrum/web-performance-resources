@@ -340,6 +340,8 @@ Redwood City, California, USA
 
 ### Core Web Vitals Tools
 
+* [Webmitki Core Web Vitals (Turkish)](https://webmitki.com/tr/araclar/site-hizi/): Interpret existing LCP, INP and CLS measurements in Turkish and identify tied priorities.
+
 * [Layout Shift GIF Generator](https://defaced.dev/tools/layout-shift-gif-generator/): Visualise the Core Web Vitals metric Cumulative Layout Shift (CLS) with a simple GIF.
 
 * [Cumulative Layout Shift Debugger](https://webvitals.dev/cls): Visualise the Cumulative Layout Shift (CLS) to identify what needs improving on mobile and/or desktop in the initial load of a website.
